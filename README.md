@@ -1,5 +1,7 @@
 # CHIP-8 Emulator in C
 
+https://github.com/clarencelubrin/chip-8/blob/main/misc/chip8-spaceinv.mp4
+
 This is a CHIP-8 Emulator with SuperChip (Modern) support. It is backwards compatible with the original CHIP-8 instruction set. It uses SDL3 for the graphics library.
 
 ## Specifications
